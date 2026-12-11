@@ -29,7 +29,7 @@ const LandingNavbar = () => {
             <img src={logoImg} alt="MediSync Logo" className="w-full h-full object-contain" />
           </div>
           <span className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tighter">
-            Medi<span className="text-[#2A7FFF]">Sync</span>
+            MediNova<span className="text-[#2A7FFF]"> Plus<span className='text-[#33ff00]'>+</span></span>
           </span>
         </button>
 
