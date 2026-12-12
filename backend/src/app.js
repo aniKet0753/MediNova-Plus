@@ -133,19 +133,14 @@ app.use('/api/prescriptions', prescriptionRoutes);
 app.use('/api/appointments', appointmentRoutes);
 
 
-if (process.env.NODE_ENV === 'production') {
-  const publicPath = path.join(process.cwd(), 'public');
-  app.use(express.static(publicPath));
-  
-  app.get(/.*/, (req, res) => {
-    res.sendFile(path.resolve(publicPath, 'index.html'));
+// Root endpoint
+app.get('/', (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: 'MediSync Clinical Backend is running!',
+    environment: process.env.NODE_ENV
   });
-} else {
-  app.get('/', (req, res) => {
-    res.send('MediSync API is running in development mode — Z+ Security Active');
-  });
-}
-
+});
 
 app.use(notFound);
 app.use(errorHandler);
