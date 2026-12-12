@@ -18,7 +18,7 @@ api.interceptors.request.use((config) => {
   }
 
   try {
-    const stored = localStorage.getItem('MediSync_user');
+    const stored = localStorage.getItem('mediSync_user');
     if (stored) {
       const userData = JSON.parse(stored);
       if (userData?.token) {
@@ -35,7 +35,7 @@ api.interceptors.request.use((config) => {
     }
   } catch (err) {
     console.error('[API] Auth interceptor error:', err);
-    localStorage.removeItem('MediSync_user');
+    localStorage.removeItem('mediSync_user');
   }
 
   
