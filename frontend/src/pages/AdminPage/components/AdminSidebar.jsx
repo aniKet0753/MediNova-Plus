@@ -34,7 +34,7 @@ const AdminSidebar = ({
         {!collapsed && (
           <div className="flex-1 min-w-0">
             <p className="text-[1.1rem] font-black leading-none text-slate-800 dark:text-white">
-              MediSync
+              MediNova Plus+
             </p>
             <p className="text-[0.6rem] font-black uppercase tracking-[0.2em] mt-0.5 text-[#2ECC71]">
               Admin Console

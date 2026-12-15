@@ -25,7 +25,7 @@ const DesktopSidebar = ({
         {!collapsed && (
           <div className="flex flex-col flex-1 min-w-0">
             <h1 className="text-[1.1rem] font-extrabold text-[#1F2937] dark:text-white leading-tight tracking-tight">
-              MediSync
+              MediNova Plus+
             </h1>
             <p className="text-[0.6rem] font-bold text-[#2A7FFF] uppercase tracking-[0.15em] mt-0.5">
               Clinical Atelier
