@@ -24,7 +24,7 @@ const SignupBranding = () => {
           />
         </div>
         <div className="text-xl font-black text-white tracking-tight drop-shadow-lg">
-          Medi<span className="text-[#2A7FFF]">Sync</span>
+          Medi<span className="text-[#2A7FFF]">Nova Plus+</span>
         </div>
       </div>
 
