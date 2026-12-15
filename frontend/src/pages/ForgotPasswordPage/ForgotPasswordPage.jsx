@@ -83,7 +83,7 @@ const ForgotPasswordPage = () => {
         </div>
 
         <p className="mt-12 text-center text-[0.75rem] font-black text-slate-300 dark:text-slate-600 uppercase tracking-[0.3em]">
-          MediSync Security Protocol v2.4.0
+          MediNova Plus+ Security Protocol v2.4.0
         </p>
       </div>
     </div>

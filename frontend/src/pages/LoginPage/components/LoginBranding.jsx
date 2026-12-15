@@ -15,7 +15,7 @@ const LoginBranding = () => {
           <img src={logoImg} alt="MediSync" className="w-full h-full object-contain scale-[1.2]" />
         </div>
         <div className="text-3xl font-black text-slate-900 dark:text-white tracking-tight drop-shadow-sm">
-          Medi<span className="text-[#2A7FFF]">Sync</span>
+          Medi<span className="text-[#2A7FFF]">Nova </span><span>Plus+</span>
         </div>
       </div>
 

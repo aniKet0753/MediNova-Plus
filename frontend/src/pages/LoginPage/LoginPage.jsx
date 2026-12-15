@@ -98,7 +98,7 @@ const LoginPage = () => {
     <div className="min-h-screen w-full flex items-center justify-center font-sans relative overflow-hidden bg-[#ecf0f3] dark:bg-[#121826]">
       <SEO
         title={`Portal Login - ${role}`}
-        description="Authenticate securely to access your MediSync clinical node and synchronize your health protocols."
+        description="Authenticate securely to access your MediNova Plus+ clinical node and synchronize your health protocols."
       />
       <AuthDecorations />
 
@@ -136,7 +136,7 @@ const LoginPage = () => {
 
             {role === 'Patient' && (
               <div className="text-center mt-6 text-[0.85rem] text-slate-500 font-medium">
-                New to MediSync?{' '}
+                New to MediNova Plus Plus?{' '}
                 <Link to="/signup" className="text-[#2A7FFF] font-black hover:underline">
                   Create account
                 </Link>
