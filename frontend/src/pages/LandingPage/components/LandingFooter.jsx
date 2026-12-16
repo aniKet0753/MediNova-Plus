@@ -22,7 +22,7 @@ const LandingFooter = () => {
             className="text-3xl font-black text-slate-900 dark:text-white tracking-tighter mb-8 block cursor-pointer hover:opacity-80 transition-opacity"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
-            Medi<span className="text-[#2A7FFF]">Sync</span>
+            Medi<span className="text-[#2A7FFF]"> Nova Plus+</span>
           </span>
           <p className="text-[1rem] font-medium text-slate-500 dark:text-slate-400 max-w-sm mb-10 leading-relaxed uppercase tracking-widest opacity-60">
             The next-generation protocol for clinical data synchronization and specialist
